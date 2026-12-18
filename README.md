@@ -1,18 +1,7 @@
 # Rob Run Trainer
 
-<!-- Add a cover image here:
-![Rob Run Trainer](assets/rob-run-cover.png)
--->
 
-> 📷 **Cover image:** place your main screenshot in `assets/` and update the path above.
 
-<!-- Add feature screenshots here:
-![Trainer interface](assets/interface.png)
-![ESP preview](assets/esp-preview.png)
-![Settings](assets/settings.png)
--->
-
-> 🖼️ **Feature screenshots:** add interface and functionality previews here.
 
 ## 📥 Download
 
